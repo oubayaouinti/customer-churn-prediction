@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb~
+
+# Data files (large or sensitive)
+data/raw/*.csv
+data/processed/*.csv
+
+# Models
+models/*.joblib
+models/*.pkl
+models/*.pickle
+
+# Environment variables
+.env
+.env.local
+*.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Streamlit
+.streamlit/
+
+# Reports (generated)
+report/*.pdf
+report/*.docx
+
+# Temporary files
+*.tmp
+*.temp
