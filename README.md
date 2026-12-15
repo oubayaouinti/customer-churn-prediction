@@ -101,7 +101,7 @@ jupyter nbconvert --to notebook --execute notebooks/02_model_training_evaluation
 ### Run Streamlit App
 
 ```bash
-streamlit run app/streamlit_app.py
+python -m streamlit run app/streamlit_app.py
 ```
 
 The app will be available at `http://localhost:8501`
