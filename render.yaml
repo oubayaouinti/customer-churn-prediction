@@ -4,4 +4,4 @@ services:
     runtime: docker
     plan: free
     healthCheckPath: /_stcore/health
-    autoDeploy: true
+    autoDeployTrigger: commit
