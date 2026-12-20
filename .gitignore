@@ -18,6 +18,7 @@ data/processed/*.csv
 
 # Models
 models/*.joblib
+!models/best_model.joblib
 models/*.pkl
 models/*.pickle
 
